@@ -1,0 +1,183 @@
+.player-hand {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 2px solid #e9ecef;
+  transition: all 0.3s ease;
+}
+
+.player-hand:hover {
+  border-color: #007bff;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.15);
+}
+
+.player-title {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #495057;
+  font-size: 1.3rem;
+  font-weight: 600;
+}
+
+.hand-cards {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  min-height: 120px;
+  align-items: center;
+}
+
+.empty-hand {
+  display: flex;
+  gap: 1rem;
+}
+
+.empty-card {
+  width: 80px;
+  height: 120px;
+  background: #e9ecef;
+  border: 2px dashed #adb5bd;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.hand-card-container {
+  position: relative;
+}
+
+.hand-card {
+  width: 80px;
+  height: 120px;
+  background: white;
+  border: 2px solid #28a745;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.hand-card .card-value {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+  line-height: 1;
+}
+
+.hand-card .card-suit {
+  font-size: 1.8rem;
+  line-height: 1;
+}
+
+.remove-card-btn {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  width: 24px;
+  height: 24px;
+  background: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.remove-card-btn:hover {
+  background: #c82333;
+  transform: scale(1.1);
+}
+
+.hand-status {
+  text-align: center;
+  min-height: 20px;
+}
+
+.status-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  display: inline-block;
+}
+
+.status-text:not(.status-complete):not(.status-error) {
+  color: #6c757d;
+  background: #e9ecef;
+}
+
+.status-complete {
+  color: #155724;
+  background: #d4edda;
+  border: 1px solid #c3e6cb;
+}
+
+.status-error {
+  color: #721c24;
+  background: #f8d7da;
+  border: 1px solid #f5c6cb;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .hand-cards {
+    min-height: 100px;
+  }
+  
+  .empty-card,
+  .hand-card {
+    width: 70px;
+    height: 105px;
+  }
+  
+  .hand-card .card-value {
+    font-size: 1.2rem;
+  }
+  
+  .hand-card .card-suit {
+    font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .player-hand {
+    padding: 1rem;
+  }
+  
+  .empty-card,
+  .hand-card {
+    width: 60px;
+    height: 90px;
+  }
+  
+  .hand-card .card-value {
+    font-size: 1rem;
+  }
+  
+  .hand-card .card-suit {
+    font-size: 1.4rem;
+  }
+  
+  .remove-card-btn {
+    width: 20px;
+    height: 20px;
+    font-size: 1rem;
+    top: -6px;
+    right: -6px;
+  }
+} 
